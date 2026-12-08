@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+build/
+.kotlin/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.fleet/
+
+# Toolchain local
+.tooling/
+
+# Firmas y secretos
+keystore.properties
+*.jks
+*.keystore
+
+# Artefactos
+dist/
+*.apk
+*.aab
+*.log
+.DS_Store
